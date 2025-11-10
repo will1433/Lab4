@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>UMBC IS — Undergraduate Programs</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header>
+      <div class="container head">
+        <div class="brand">
+          <div class="crest"></div>
+          <div>
+            <small>UMBC</small>
+            <strong>Information Systems</strong>
+          </div>
+        </div>
+        <nav>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="#degrees">Degrees</a></li>
+            <li><a href="#advising">Advising</a></li>
+            <li><a href="#fouryear">4-Year Plans</a></li>
+            <li><a class="apply" href="#apply">Apply</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <section class="hero">
+      <div class="container inner">
+        <div>
+          <span class="tag">Undergraduate</span>
+          <h1>Undergraduate Programs</h1>
+          <p class="lead">
+            Blend technology, people, and business. Choose the B.S. in
+            Information Systems or the B.A. in Business Technology
+            Administration. Build a portfolio through projects, co-ops, and a
+            senior capstone.
+          </p>
+        </div>
+        <div class="hero-figure"></div>
+      </div>
+    </section>
+
+    <section id="degrees">
+      <div class="container">
+        <h2>Degrees Offered</h2>
+        <div class="grid cols-2">
+          <article class="card">
+            <h3>B.S. in Information Systems</h3>
+            <p class="muted">
+              A mix of technical and human-centered skills. Ideal for systems
+              analysis, UX, and data roles.
+            </p>
+            <ul class="list">
+              <li>Core: programming, databases, systems analysis, and UX</li>
+              <li>Math and statistics foundation</li>
+              <li>Capstone with industry partners</li>
+            </ul>
+            <p><a class="btn" href="#fouryear">View Plan</a></p>
+          </article>
+          <article class="card">
+            <h3>B.A. in Business Technology Administration</h3>
+            <p class="muted">
+              Business-focused with strong IS foundation. Great for product and
+              analytics careers.
+            </p>
+            <ul class="list">
+              <li>Business and technology integration</li>
+              <li>Process and analytics courses</li>
+              <li>Project-based learning</li>
+            </ul>
+            <p><a class="btn" href="#fouryear">View Plan</a></p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="advising" style="background: #fff">
+      <div class="container">
+        <h2>Advising & Support</h2>
+        <div class="grid cols-3">
+          <div class="card">
+            <strong>Appointments</strong>
+            <p class="muted">
+              Plan your schedule and discuss graduation requirements.
+            </p>
+            <a class="btn" href="contact.html">Book Now</a>
+          </div>
+          <div class="card">
+            <strong>Peer Tutoring</strong>
+            <p class="muted">
+              Get help with programming, databases, and UX courses.
+            </p>
+            <a class="btn" href="#">View Schedule</a>
+          </div>
+          <div class="card">
+            <strong>Career Prep</strong>
+            <p class="muted">
+              Internships, resume reviews, and networking events.
+            </p>
+            <a class="btn" href="#">Learn More</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="fouryear">
+      <div class="container">
+        <h2>Four-Year Sample Plans</h2>
+        <div class="grid cols-2">
+          <div class="card">
+            <h3>B.S. IS</h3>
+            <ul class="list">
+              <li>Year 1: Intro IS, programming, math</li>
+              <li>Year 2: DB, networks, UX</li>
+              <li>Year 3: Systems analysis, electives</li>
+              <li>Year 4: Capstone, advanced electives</li>
+            </ul>
+          </div>
+          <div class="card">
+            <h3>B.A. BTA</h3>
+            <ul class="list">
+              <li>Year 1: Business core, IS intro</li>
+              <li>Year 2: Analytics, communication</li>
+              <li>Year 3: IS projects, management</li>
+              <li>Year 4: Strategy and electives</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="apply" class="apply-wrap">
+      <div class="container apply-grid">
+        <div>
+          <h2 style="color: #f7d974">Apply Today</h2>
+          <p class="muted" style="color: #ddd">
+            Join a program where technology meets people and business.
+          </p>
+          <div class="cta">
+            <a
+              class="btn"
+              style="
+                background: var(--gold);
+                color: #000;
+                border-color: var(--gold);
+              "
+              href="#"
+              >Apply Now</a
+            >
+            <a class="btn ghost" href="contact.html">Contact Advisor</a>
+          </div>
+        </div>
+        <div class="apply-card">
+          <h3>Need Help?</h3>
+          <p class="muted" style="color: #ddd">
+            Email us at <a href="mailto:is@umbc.edu">is@umbc.edu</a> or call
+            (410) 455-XXXX.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <div class="container foot">
+        <div>
+          <h4 style="color: #f7d974">UMBC Information Systems</h4>
+          <p class="muted">Connecting people, data, and organizations.</p>
+        </div>
+        <div>
+          <h4>Explore</h4>
+          <ul class="list">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="#degrees">Degrees</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="copyright">
+        © <span id="y"></span> UMBC IS. All rights reserved.
+      </div>
+    </footer>
+    <script>
+      document.getElementById("y").textContent = new Date().getFullYear();
+    </script>
+  </body>
+</html>

@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>UMBC IS — Contact Us</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header>
+      <div class="container head">
+        <div class="brand">
+          <div class="crest"></div>
+          <div>
+            <small>UMBC</small>
+            <strong>Information Systems</strong>
+          </div>
+        </div>
+        <nav>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="undergraduate.html">Undergraduate</a></li>
+            <li><a class="apply" href="undergraduate.html#apply">Apply</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <section class="hero">
+      <div class="container inner">
+        <div>
+          <span class="tag">Get in touch</span>
+          <h1>Contact Us</h1>
+          <p class="lead">
+            Reach the UMBC Information Systems Department for advising, program
+            questions, partnerships, and media requests.
+          </p>
+        </div>
+        <div class="hero-figure"></div>
+      </div>
+    </section>
+
+    <section>
+      <div class="container grid cols-2">
+        <div class="card">
+          <h2>Send us a message</h2>
+          <form
+            onsubmit="event.preventDefault(); alert('Thanks! This demo form is not wired to a backend.');"
+          >
+            <label for="name">Full Name</label>
+            <input id="name" required />
+
+            <label for="email">Email</label>
+            <input id="email" type="email" required />
+
+            <label for="topic">Topic</label>
+            <select id="topic">
+              <option>General question</option>
+              <option>Undergraduate advising</option>
+              <option>Graduate programs</option>
+              <option>Partnerships</option>
+              <option>Media/press</option>
+            </select>
+
+            <label for="msg">Message</label>
+            <textarea id="msg" placeholder="How can we help?"></textarea>
+
+            <div class="cta">
+              <button class="btn primary" type="submit">Submit</button>
+              <button class="btn ghost" type="reset">Clear</button>
+            </div>
+          </form>
+        </div>
+
+        <aside class="grid" style="gap: 18px">
+          <div class="card">
+            <h2>Department Info</h2>
+            <ul class="list">
+              <li>Email: <a href="mailto:is@umbc.edu">is@umbc.edu</a></li>
+              <li>Phone: (410) 455-XXXX</li>
+              <li>Office: ITE Building, UMBC</li>
+              <li>Hours: Mon–Fri, 9am–4pm</li>
+            </ul>
+          </div>
+          <div class="card">
+            <h2>Visit Us</h2>
+            <div class="photo" style="min-height: 220px"></div>
+            <p class="small">
+              Map placeholder — replace with Google Maps embed.
+            </p>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section class="apply-wrap">
+      <div class="container apply-grid">
+        <div>
+          <h2 style="color: #f7d974">Prefer to talk directly?</h2>
+          <p class="muted" style="color: #ddd">
+            Call us during office hours or email—we’ll get back within 1–2
+            business days.
+          </p>
+          <div class="cta">
+            <a
+              class="btn"
+              style="
+                background: var(--gold);
+                color: #000;
+                border-color: var(--gold);
+              "
+              href="tel:+1410455XXXX"
+              >Call Now</a
+            >
+            <a class="btn ghost" href="mailto:is@umbc.edu">Email Us</a>
+          </div>
+        </div>
+        <div class="apply-card">
+          <h3>Office Hours</h3>
+          <p class="muted" style="color: #ddd">
+            Mon–Fri, 9am–4pm<br />ITE Building, UMBC
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <div class="container foot">
+        <div>
+          <h4 style="color: #f7d974">UMBC Information Systems</h4>
+          <p class="muted">Connecting people, data, and organizations.</p>
+        </div>
+        <div>
+          <h4>Explore</h4>
+          <ul class="list">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="undergraduate.html">Undergraduate</a></li>
+            <li><a href="#">Graduate</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Contact</h4>
+          <ul class="list">
+            <li><a href="mailto:is@umbc.edu">Email</a></li>
+            <li><a href="tel:+1410455XXXX">Phone</a></li>
+            <li><a href="#">Visit</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="copyright">
+        © <span id="y"></span> UMBC IS. All rights reserved.
+      </div>
+    </footer>
+    <script>
+      document.getElementById("y").textContent = new Date().getFullYear();
+    </script>
+  </body>
+</html>
